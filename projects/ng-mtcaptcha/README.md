@@ -2,6 +2,8 @@
 
 Angular library for integrating MTCaptcha into Angular applications. This library provides Angular components and services to easily add MTCaptcha verification to your forms.
 
+Learn more at [MTCaptcha](https://www.mtcaptcha.com/). For a live experience and to build a custom captcha configuration, try the [MTCaptcha Code Builder and Demo](https://service.mtcaptcha.com/mtcv1/demo/).
+
 ## Installation
 
 Install the package using npm:
