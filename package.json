@@ -1,5 +1,5 @@
 {
-  "name": "ng-mtcaptcha-workspace",
+  "name": "ng-mtcaptcha",
   "version": "0.6.0",
   "scripts": {
     "ng": "ng",
